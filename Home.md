@@ -1,5 +1,3 @@
-Welcome to the nano wiki!
-
 ## Open-source projects using nano
 
 * [couchbase-channels] — Couchbase Sync for apps where each user has many mobile devices
