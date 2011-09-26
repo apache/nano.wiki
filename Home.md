@@ -7,7 +7,6 @@
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
 * [node-telemetry] — Simple telemetry server written in Node.js
 
-[
 [imagenie]: https://github.com/thiagoarrais/imagenie
 [couchbase-channels]: https://github.com/jchris/couchbase-channels
 [photoshare]: https://github.com/nitobi/PhotoShare
