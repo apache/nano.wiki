@@ -7,11 +7,21 @@
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
 * [node-telemetry] — Simple telemetry server written in Node.js
 
+# Open-source modules using nano
+
+* [banzai] — Content Processing Pipeline for NoSQL Document Databases
+* [mesh] — Steelmesh server integration tools
+* [steelmesh] —  A Node.js + CouchDB deployment platform
+
 [imagenie]: https://github.com/thiagoarrais/imagenie
 [couchbase-channels]: https://github.com/jchris/couchbase-channels
 [photoshare]: https://github.com/nitobi/PhotoShare
 [node-telemetry]: https://github.com/thinkjson/node-telemetry
 [couchTasks]: https://github.com/daleharvey/couchtasks-server
-[couchTasks-live]: http://couchtasks.arandomurl.com
+[couchTasks-live]: https://couchtasks.arandomurl.com
 [barnyrd-dash]: https://github.com/TheDeveloper/barnyrd-dash
-[barnyrd-live]: http://barnyrd.no.de/
+[barnyrd-live]: https://barnyrd.no.de/
+[banzai]: https://github.com/pgte/banzai
+[mesh]: https://github.com/steelmesh/mesh
+[steelmesh]: https://github.com/steelmesh/steelmesh
+
