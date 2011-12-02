@@ -7,7 +7,7 @@
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
 * [node-telemetry] — Simple telemetry server written in Node.js
 
-# Open-source modules using nano
+## Open-source modules using nano
 
 * [banzai] — Content Processing Pipeline for NoSQL Document Databases
 * [mesh] — Steelmesh server integration tools
