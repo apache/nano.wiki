@@ -14,6 +14,15 @@
 * [mesh] — Steelmesh server integration tools
 * [steelmesh] —  A Node.js + CouchDB deployment platform
 
+## Companies using nano
+
+* [Moveline] — United States
+* [expensecat] — United States, Portugal
+* [CouchBase] — United States
+* [Orchestra] — United States
+* [IRIS] — Spain
+
+
 [imagenie]: https://github.com/thiagoarrais/imagenie
 [couchbase-channels]: https://github.com/jchris/couchbase-channels
 [photoshare]: https://github.com/nitobi/PhotoShare
@@ -26,3 +35,8 @@
 [mesh]: https://github.com/steelmesh/mesh
 [steelmesh]: https://github.com/steelmesh/steelmesh
 [maple]: https://github.com/jdubie/maple
+[CouchBase]: http://couchbase.com
+[expensecat]: http://expense.cat
+[Moveline]: http://moveline.com
+[Orchestra]: http://www.orchestra.com/
+[IRIS]: http://www.iris.cat/
