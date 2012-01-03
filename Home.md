@@ -1,6 +1,6 @@
 ## Open-source projects using nano
 
-* [barnyrd-dash] - HTML5 Animal Racing and Chat for Game Addicts ([live][barnyrd-live])
+* [barnyrd-dash] — HTML5 Animal Racing and Chat for Game Addicts ([live][barnyrd-live])
 * [couchbase-channels] — Couchbase Sync for apps where each user has many mobile devices
 * [couchTasks] — To Do Application ([live][couchTasks-live])
 * [imagenie] — RESTful image hosting
