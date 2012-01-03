@@ -6,6 +6,7 @@
 * [imagenie] — RESTful image hosting
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
 * [node-telemetry] — Simple telemetry server written in Node.js
+* [maple] — Sweet way to create a CMS site
 
 ## Open-source modules using nano
 
@@ -24,4 +25,4 @@
 [banzai]: https://github.com/pgte/banzai
 [mesh]: https://github.com/steelmesh/mesh
 [steelmesh]: https://github.com/steelmesh/steelmesh
-
+[maple]: https://github.com/jdubie/maple
