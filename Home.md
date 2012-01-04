@@ -10,7 +10,7 @@
 
 ## Open-source modules using nano
 
-* [banzai] — Content Processing Pipeline for NoSQL Document Databases
+* [banzai] — Document Processing Pipeline for Document Databases
 * [mesh] — Steelmesh server integration tools
 * [steelmesh] —  A Node.js + CouchDB deployment platform
 
