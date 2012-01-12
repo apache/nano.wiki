@@ -5,7 +5,7 @@
 * [couchTasks] — To Do Application ([live][couchTasks-live])
 * [imagenie] — RESTful image hosting
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
-* [node-telemetry] — Simple telemetry server written in Node.js
+* [node-telemetry](https://github.com/OSBI/node-telemetry) — Simple telemetry server written in Node.js
 * [maple] — Sweet way to create a CMS site
 
 ## Open-source modules using nano
