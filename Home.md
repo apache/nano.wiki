@@ -7,6 +7,7 @@
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
 * [node-telemetry](https://github.com/OSBI/node-telemetry) — Simple telemetry server written in Node.js
 * [maple] — Sweet way to create a CMS site
+* [couchtty] — Console application for interacting with CouchDB
 
 ## Open-source modules using nano
 
@@ -35,6 +36,7 @@
 [mesh]: https://github.com/steelmesh/mesh
 [steelmesh]: https://github.com/steelmesh/steelmesh
 [maple]: https://github.com/jdubie/maple
+[couchtty]: https://github.com/DamonOehlman/couchtty
 [CouchBase]: http://couchbase.com
 [expensecat]: http://expense.cat
 [Moveline]: http://moveline.com
