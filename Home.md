@@ -8,6 +8,7 @@
 * [node-telemetry](https://github.com/OSBI/node-telemetry) — Simple telemetry server written in Node.js
 * [maple] — Sweet way to create a CMS site
 * [couchtty] — Console application for interacting with CouchDB
+* [cloudq] — A high performance/persistent http job queue.
 
 ## Open-source modules using nano
 
@@ -22,7 +23,7 @@
 * [CouchBase] — United States
 * [Orchestra] — United States
 * [IRIS] — Spain
-
+* [Jack Russen Software][jackhq] — United States
 
 [imagenie]: https://github.com/thiagoarrais/imagenie
 [couchbase-channels]: https://github.com/jchris/couchbase-channels
@@ -42,3 +43,5 @@
 [Moveline]: http://moveline.com
 [Orchestra]: http://www.orchestra.com/
 [IRIS]: http://www.iris.cat/
+[cloudq]: https://github.com/twilson63/node-cloudq
+[jackhq]: http://www.jackhq.com/
