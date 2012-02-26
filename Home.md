@@ -8,7 +8,8 @@
 * [node-telemetry](https://github.com/OSBI/node-telemetry) — Simple telemetry server written in Node.js
 * [maple] — Sweet way to create a CMS site
 * [couchtty] — Console application for interacting with CouchDB
-* [cloudq] — A high performance/persistent http job queue.
+* [cloudq] — A high performance/persistent http job queue
+* [tarantoga] — A blog in express and nano ([live][tarantoga-live])
 
 ## Open-source modules using nano
 
@@ -45,3 +46,5 @@
 [IRIS]: http://www.iris.cat/
 [cloudq]: https://github.com/twilson63/node-cloudq
 [jackhq]: http://www.jackhq.com/
+[tarantoga]: https://github.com/tarantoga/blog
+[tarantoga-live]: http://tarantoga.com/
