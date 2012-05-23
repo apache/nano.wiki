@@ -10,6 +10,7 @@
 * [couchtty] — Console application for interacting with CouchDB
 * [cloudq] — A high performance/persistent http job queue
 * [tarantoga] — A blog in express and nano ([live][tarantoga-live])
+* [xcouch] — couch [x] lightweight
 
 ## Open-source modules using nano
 
@@ -48,3 +49,4 @@
 [jackhq]: http://www.jackhq.com/
 [tarantoga]: https://github.com/tarantoga/blog
 [tarantoga-live]: http://tarantoga.com/
+[xcouch]: https://github.com/oleics/node-xcouch
