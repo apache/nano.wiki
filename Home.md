@@ -28,6 +28,7 @@
 * [Orchestra] — United States
 * [IRIS] — Spain
 * [Jack Russen Software][jackhq] — United States
+* [Sidelab][sidelab] - Australia
 
 [imagenie]: https://github.com/thiagoarrais/imagenie
 [couchbase-channels]: https://github.com/jchris/couchbase-channels
@@ -54,3 +55,4 @@
 [xcouch]: https://github.com/oleics/node-xcouch
 [futoncli]: https://github.com/dscape/futoncli
 [CouchTTY]: http://couchtty.readthedocs.org
+[sidelab]: http://www.sidelab.com/
