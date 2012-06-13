@@ -11,6 +11,7 @@
 * [cloudq] — A high performance/persistent http job queue
 * [tarantoga] — A blog in express and nano ([live][tarantoga-live])
 * [xcouch] — couch [x] lightweight
+* [futoncli] — command line futon
 
 ## Open-source modules using nano
 
@@ -50,3 +51,4 @@
 [tarantoga]: https://github.com/tarantoga/blog
 [tarantoga-live]: http://tarantoga.com/
 [xcouch]: https://github.com/oleics/node-xcouch
+[futoncli]: https://github.com/dscape/nano
