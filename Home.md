@@ -12,6 +12,7 @@
 * [tarantoga] — A blog in express and nano ([live][tarantoga-live])
 * [xcouch] — couch [x] lightweight
 * [futoncli] — command line futon
+* [CouchTTY] — A console application for interacting with CouchDB
 
 ## Open-source modules using nano
 
@@ -52,3 +53,4 @@
 [tarantoga-live]: http://tarantoga.com/
 [xcouch]: https://github.com/oleics/node-xcouch
 [futoncli]: https://github.com/dscape/futoncli
+[CouchTTY]: http://couchtty.readthedocs.org
