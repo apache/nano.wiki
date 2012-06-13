@@ -51,4 +51,4 @@
 [tarantoga]: https://github.com/tarantoga/blog
 [tarantoga-live]: http://tarantoga.com/
 [xcouch]: https://github.com/oleics/node-xcouch
-[futoncli]: https://github.com/dscape/nano
+[futoncli]: https://github.com/dscape/futoncli
