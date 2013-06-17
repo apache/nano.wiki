@@ -13,6 +13,7 @@
 * [xcouch] — couch [x] lightweight
 * [futoncli] — command line futon
 * [CouchTTY] — A console application for interacting with CouchDB
+* [sharedconfig] — For sharing application configuration across a network of machines
 
 ## Open-source modules using nano
 
@@ -57,3 +58,4 @@
 [CouchTTY]: http://couchtty.readthedocs.org
 [sidelab]: http://www.sidelab.com/
 [RedmanTech]: http://www.redmantech.com/
+[sharedconfig]: https://github.com/DamonOehlman/sharedconfig
