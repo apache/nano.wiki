@@ -7,7 +7,6 @@
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
 * [node-telemetry](https://github.com/OSBI/node-telemetry) — Simple telemetry server written in Node.js
 * [maple] — Sweet way to create a CMS site
-* [couchtty] — Console application for interacting with CouchDB
 * [cloudq] — A high performance/persistent http job queue
 * [tarantoga] — A blog in express and nano ([live][tarantoga-live])
 * [xcouch] — couch [x] lightweight
