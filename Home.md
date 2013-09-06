@@ -19,6 +19,9 @@
 * [banzai] — Document Processing Pipeline for Document Databases
 * [mesh] — Steelmesh server integration tools
 * [steelmesh] —  A Node.js + CouchDB deployment platform
+* [nanoid] — An ORM built on top of `nano`
+
+To see the comprehensive list you can consult the [npm nano page](https://npmjs.org/browse/depended/nano)
 
 ## Companies using nano
 
@@ -58,3 +61,4 @@
 [sidelab]: http://www.sidelab.com/
 [RedmanTech]: http://www.redmantech.com/
 [sharedconfig]: https://github.com/DamonOehlman/sharedconfig
+[nanoid]: https://github.com/tcha-tcho/nanoid
