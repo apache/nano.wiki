@@ -30,7 +30,7 @@ To see the comprehensive list you can consult the [npm nano page](https://npmjs.
 * [CouchBase] — United States
 * [Orchestra] — United States
 * [IRIS] — Spain
-* [Jack Russen Software][jackhq] — United States
+* [Jack Russell Software][jackhq] — United States
 * [Sidelab][sidelab] - Australia
 
 [imagenie]: https://github.com/thiagoarrais/imagenie
