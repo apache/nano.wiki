@@ -2,13 +2,10 @@
 
 * [barnyrd-dash] — HTML5 Animal Racing and Chat for Game Addicts ([live][barnyrd-live])
 * [couchbase-channels] — Couchbase Sync for apps where each user has many mobile devices
-* [couchTasks] — To Do Application ([live][couchTasks-live])
 * [imagenie] — RESTful image hosting
 * [photoshare] — Photo sharing application on CouchDB Mobile (Android)
 * [node-telemetry](https://github.com/OSBI/node-telemetry) — Simple telemetry server written in Node.js
-* [maple] — Sweet way to create a CMS site
 * [cloudq] — A high performance/persistent http job queue
-* [tarantoga] — A blog in express and nano ([live][tarantoga-live])
 * [xcouch] — couch [x] lightweight
 * [futoncli] — command line futon
 * [CouchTTY] — A console application for interacting with CouchDB
