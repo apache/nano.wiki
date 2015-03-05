@@ -14,7 +14,6 @@
 ## Open-source modules using nano
 
 * [banzai] — Document Processing Pipeline for Document Databases
-* [mesh] — Steelmesh server integration tools
 * [steelmesh] —  A Node.js + CouchDB deployment platform
 * [nanoid] — An ORM built on top of `nano`
 
